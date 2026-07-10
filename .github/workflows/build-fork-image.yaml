@@ -8,7 +8,7 @@ on:
 
 env:
   IMAGE_NAME: ghcr.io/asnaylor/acme
-  IMAGE_TAG: preserve-ingress-annotations-4525ee7
+  IMAGE_TAG: preserve-ingress-annotations-e1ba1ed
 
 jobs:
   build:
